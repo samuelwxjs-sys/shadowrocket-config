@@ -1,0 +1,42 @@
+name: Sync Upstream Shadowrocket Config
+
+on:
+  schedule:
+    # 每天 UTC 00:15（北京时间 08:15）自动拉取最新源配置并合并
+    - cron: "15 0 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "custom_general.conf"
+      - "custom_rules.txt"
+      - "merge.py"
+      - ".github/workflows/update.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Merge upstream config with custom settings
+        run: python3 merge.py
+
+      - name: Commit and push if changed
+        run: |
+          git add samshadowrocket.conf
+          git diff --cached --quiet && echo "No changes." && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update samshadowrocket.conf ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+          git push
