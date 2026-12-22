@@ -5,3 +5,4 @@ DOMAIN-SUFFIX,.cc/pw/,PROXY,extended-matching
 DOMAIN-SUFFIX,jina.ai,PROXY
 IP-CIDR,129.221.170.245/32,DIRECT,no-resolve
 DOMAIN-SUFFIX,workbuddy.ai,PROXY
+DOMAIN-SUFFIX,artificialanalysis.ai,PROXY
