@@ -6,11 +6,4 @@ DOMAIN-SUFFIX,jina.ai,PROXY
 IP-CIDR,129.221.170.245/32,DIRECT,no-resolve
 DOMAIN-SUFFIX,workbuddy.ai,PROXY
 DOMAIN-SUFFIX,artificialanalysis.ai,PROXY
-DOMAIN-KEYWORD,gemini,PROXY
-DOMAIN-SUFFIX,googleapis.com,PROXY
-DOMAIN-SUFFIX,google.com,PROXY
-DOMAIN-SUFFIX,gstatic.com,PROXY
-DOMAIN-SUFFIX,googleusercontent.com,PROXY
-DOMAIN,generativelanguage.googleapis.com,PROXY
-DOMAIN,gemini.google.com,PROXY
-DOMAIN,ai.google.dev,PROXY
+IP-CIDR,142.251.155.1/32,PROXY
