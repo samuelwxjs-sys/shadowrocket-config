@@ -1,7 +1,7 @@
 # 这些规则会插入到源配置 [Rule] 段的最顶部（最高优先级）
 # 以后想增删规则，直接在 GitHub 网页/手机 App 编辑并保存，Actions 会自动重新合并
 
-DOMAIN-SUFFIX,.cc/pw/,PROXY,extended-matching
+DOMAIN-SUFFIX,cc,Proxy
 DOMAIN-SUFFIX,jina.ai,PROXY
 IP-CIDR,129.221.170.245/32,DIRECT,no-resolve
 DOMAIN-SUFFIX,workbuddy.ai,PROXY
