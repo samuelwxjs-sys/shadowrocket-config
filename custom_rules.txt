@@ -8,3 +8,4 @@ DOMAIN-SUFFIX,workbuddy.ai,PROXY
 DOMAIN-SUFFIX,artificialanalysis.ai,PROXY
 IP-CIDR,142.251.0.0/16,Proxy
 IP-CIDR,35.212.156.22/32,DIRECT,no-resolve
+DOMAIN-SUFFIX,oracle.com,PROXY
