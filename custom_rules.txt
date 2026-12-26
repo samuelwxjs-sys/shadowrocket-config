@@ -10,3 +10,4 @@ IP-CIDR,142.251.0.0/16,Proxy
 IP-CIDR,35.212.156.22/32,DIRECT,no-resolve
 DOMAIN-SUFFIX,oracle.com,PROXY
 DOMAIN-SUFFIX,oraclecloud.com,PROXY
+DOMAIN-SUFFIX,nousresearch.com,PROXY
