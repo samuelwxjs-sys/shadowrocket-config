@@ -12,3 +12,6 @@ DOMAIN-SUFFIX,oracle.com,PROXY
 DOMAIN-SUFFIX,oraclecloud.com,PROXY
 DOMAIN-SUFFIX,oracleinfinity.io,PROXY
 DOMAIN-SUFFIX,nousresearch.com,PROXY
+IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+IP-CIDR6,fd7a:115c:a1e0::/48,DIRECT,no-resolve
+DOMAIN-SUFFIX,ts.net,DIRECT
